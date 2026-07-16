@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Landing Page</title>
+</head>
+
+<body class="bg-white overflow-x-hidden">
+
+<!-- Background -->
+<div class="relative overflow-hidden">
+
+    <!-- Grid -->
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#edf0f5_1px,transparent_1px),linear-gradient(to_bottom,#edf0f5_1px,transparent_1px)] bg-[size:160px_160px]"></div>
+
+    <!-- Gradient -->
+    <div class="absolute right-0 top-32 w-[600px] h-[600px] rounded-full bg-purple-300/30 blur-[180px]"></div>
+
+    <!-- Content -->
+    <div class="relative w-full  lg:px-8">
+
+        <!-- Navbar -->
+        <header class=" flex w-full justify-around items-center bg-white bg-opacity-90 sticky shadow lg:px-8 lg:py-3 backdrop-blur-lg backdrop-saturate-150 ">
+
+            <!-- Logo -->
+            <div class="text-indigo-600">
+                <svg width="36" height="36" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M4 12c3-4 7-4 10 0s7 4 10 0"></path>
+                </svg>
+            </div>
+
+            <!-- Menu mobile + desktop -->
+            <div class="flex items-center gap-4">
+                <details class="relative md:hidden">
+                    <summary class="cursor-pointer list-none font-medium text-gray-800"> Menu </summary>
+                    <div class="absolute right-0 mt-3 w-44 rounded-xl border border-gray-200 bg-white p-3 shadow-lg">
+                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Product</a>
+                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Features</a>
+                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Marketplace</a>
+                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Company</a>
+                    </div>
+                </details>
+
+                <nav class="hidden md:flex gap-16 font-medium text-gray-800">
+                    <a href="#">Product</a>
+                    <a href="#">Features</a>
+                    <a href="#">Marketplace</a>
+                    <a href="#">Company</a>
+                </nav>
+
+              
+            </div>
+
+        </header>
+
+
+        <!-- Hero -->
+        <section class="relative overflow-hidden px-6 grid lg:grid-cols-2 items-center min-h-[70vh] py-6 lg:py-4">
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center md:hidden"></div>
+            <div class="absolute inset-0 bg-black/50 md:hidden"></div>
+           
+            <!-- Left -->
+            <div class="relative z-10 md:relative md:z-auto">
+               
+                <h1 class="text-2xl lg:text-6xl font-bold leading-[0.95] text-slate-900 md:text-slate-900 text-white max-w-3xl">
+                    We're changing the way people connect
+                </h1>
+
+                <p class="text-gray-500 md:text-gray-500 text-white/90 text-sm leading-relaxed mt-6 max-w-2xl">
+                    Anim aute id magna aliqua ad ad non deserunt sunt.
+                    Qui irure qui lorem cupidatat commodo.
+                    Elit sunt amet fugiat veniam occaecat fugiat aliqua.
+                    Anim aute id magna aliqua ad ad non deserunt sunt.
+                </p>
+
+                <div class="flex gap-6 mt-8">
+
+                    <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-semibold shadow-lg">
+                        Get started
+                    </button>
+
+                    <button class="font-semibold text-white md:text-gray-900">
+                        Live demo →
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Images -->
+            <div class="relative  hidden lg:block h-[650px]">
+
+                <!-- Column 1 -->
+                <div class="absolute  right-8 top-8 space-y-36 space-x-12">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1496436818536-e239445d3327?q=80&w=1200"
+                        class="w-72 rounded-3xl shadow-2xl object-cover">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200"
+                        class="w-52 rounded-3xl shadow-2xl object-cover">
+
+                </div>
+
+                <!-- Column 2 -->
+                <div class="absolute  right-70 top-60 space-y-8">
+
+                    
+                    <img
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200"
+                        class="w-72 rounded-3xl shadow-2xl object-cover  ">
+
+                </div>
+
+                <!-- Column 3 -->
+                <div class="absolute  right-[470px] top-0">
+
+                    <img
+                         src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200"
+                        class="w-80 rounded-3xl shadow-2xl object-cover  ">
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</div>
+<!-- Missions-->
+<section class="py-6 px-6 bg-[#FDF5F1] min-w-full">
+    <div class="container min-w-full  px-1 sm:px-2">
+        <h2 class="text-2xl font-bold text-center text-slate-900 mb-4 sm:mb-6">Our Missions</h2>
+        <p class="text-base text-center text-slate-600 mx-auto mb-6 sm:mb-8 max-w-2xl">
+            We are committed to providing the best experience for our users and continuously improving our services.
+        </p>
+
+        <div class="grid w-full   gap-8 lg:grid-cols-4 lg:mx-32 md:grid-cols-2 sm:grid-cols-1">
+            <div class="group relative flex min-h-[360px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                <div class="h-[50%] overflow-hidden">
+                    <img class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                         src="https://images.unsplash.com/photo-1496436818536-e239445d3327?q=80&w=1200" alt="investment-seed-round" />
+                </div>
+                <div class="flex flex-1 flex-col justify-between p-3">
+                    <div>
+                        <h6 class="mb-2 text-xl font-semibold text-slate-800">Successful Seed Round</h6>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            We are thrilled to announce the completion of our seed round, securing $2M in investment to fuel product development and market expansion.
+                        </p>
+                    </div>
+                    <button class="mt-4 w-fit rounded-md bg-slate-800 px-4 py-2 text-sm text-white transition-all hover:bg-slate-700" type="button">
+                        Read article
+                    </button>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center bg-slate-900/85 px-5 text-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                    <div>
+                        <h6 class="mb-2 text-xl font-semibold text-white">Successful Seed Round</h6>
+                        <p class="text-sm leading-relaxed text-slate-200">
+                            We are thrilled to announce the completion of our seed round, securing $2M in investment to fuel product development and market expansion.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative flex min-h-[360px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                <div class="h-[50%] overflow-hidden">
+                    <img class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                         src="https://images.unsplash.com/photo-1496436818536-e239445d3327?q=80&w=1200" alt="investment-seed-round" />
+                </div>
+                <div class="flex flex-1 flex-col justify-between p-5">
+                    <div>
+                        <h6 class="mb-2 text-xl font-semibold text-slate-800">Successful Seed Round</h6>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            We are thrilled to announce the completion of our seed round, securing $2M in investment to fuel product development and market expansion.
+                        </p>
+                    </div>
+                    <button class="mt-4 w-fit rounded-md bg-slate-800 px-4 py-2 text-sm text-white transition-all hover:bg-slate-700" type="button">
+                        Read article
+                    </button>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center bg-slate-900/85 px-5 text-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                    <div>
+                        <h6 class="mb-2 text-xl font-semibold text-white">Successful Seed Round</h6>
+                        <p class="text-sm leading-relaxed text-slate-200">
+                            We are thrilled to announce the completion of our seed round, securing $2M in investment to fuel product development and market expansion.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative flex min-h-[360px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                <div class="h-[50%] overflow-hidden">
+                    <img class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                         src="https://images.unsplash.com/photo-1496436818536-e239445d3327?q=80&w=1200" alt="investment-seed-round" />
+                </div>
+                <div class="flex flex-1 flex-col justify-between p-5">
+                    <div>
+                        <h6 class="mb-2 text-xl font-semibold text-slate-800">Successful Seed Round</h6>
+                        <p class="text-sm leading-relaxed text-slate-600">
+                            We are thrilled to announce the completion of our seed round, securing $2M in investment to fuel product development and market expansion.
+                        </p>
+                    </div>
+                    <button class="mt-4 w-fit rounded-md bg-slate-800 px-4 py-2 text-sm text-white transition-all hover:bg-slate-700" type="button">
+                        Read article
+                    </button>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center bg-slate-900/85 px-5 text-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                    <div>
+                        <h6 class="mb-2 text-xl font-semibold text-white">Successful Seed Round</h6>
+                        <p class="text-sm leading-relaxed text-slate-200">
+                            We are thrilled to announce the completion of our seed round, securing $2M in investment to fuel product development and market expansion.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+ 
+        </div>
+    </div>
+</section>
+
+<!-- A la une -->
+<section class="flex w-full flex-col   bg-[#1B4164]">
+        <section class="mx-auto flex max-w-5xl flex-col gap-4 rounded-2xl bg-[#1B4164] p-4  sm:p-5 lg:flex-row lg:p-6">
+            
+            <div class="w-full overflow-hidden rounded-xl  mr-5 lg:w-[58%]">
+                <h2 class="text-2xl font-semibold mb-5 text-white">A la une </h2>
+                <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=80" alt="Image principale" class="h-64 w-full object-cover rounded-lg sm:h-72" />
+                <div class="p-4 text-white">
+                    
+                    <p class="mt-1 text-md text-white">Découvrez notre dernière actualité avec un design moderne et sobre.</p>
+                    <p class="mt-3 text-xs font-medium text-slate-400">12 juillet 2026</p>
+                </div>
+            </div>
+
+            
+
+            <div class="flex w-full flex-col gap-3 lg:w-[42%]">
+                <h2 class="text-2xl font-semibold mb-3 text-white">-------------- </h2>
+                <div class="rounded-xl    p-2 ">
+                    <div class="flex items-start gap-3">
+                        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=300&q=80" alt="Miniature 1" class="h-24 w-24 rounded-lg object-cover" />
+                        <div class="min-w-0 flex-1">
+                            <h3 class="text-sm font-semibold text-white">Élément 1</h3>
+                            <p class="mt-1 text-xs text-white">Description courte et claire du premier élément, avec plus de place pour mieux se lire.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-xl p-2 ">
+                    <div class="flex items-start gap-3">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=300&q=80" alt="Miniature 2" class="h-24 w-24 rounded-lg object-cover" />
+                        <div class="min-w-0 flex-1">
+                            <h3 class="text-sm font-semibold text-white">Élément 2</h3>
+                            <p class="mt-1 text-xs text-white">Description courte et claire du deuxième élément, avec plus de place pour mieux se lire.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-xl    p-2 ">
+                    <div class="flex items-start gap-3">
+                        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=300&q=80" alt="Miniature 3" class="h-24 w-24 rounded-lg object-cover" />
+                        <div class="min-w-0 flex-1">
+                            <h3 class="text-sm font-semibold text-white">Élément 3</h3>
+                            <p class="mt-1 text-xs text-white">Description courte et claire du troisième élément, avec plus de place pour mieux se lire.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+</section> 
+
+<!-- commmissions  -->
+<section class="relative w-full overflow-hidden bg-[#C7E3CD] px-6 py-10 sm:px-8 lg:px-10">
+  <div
+    class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1496436818536-e239445d3327?q=80&w=1200')] bg-center bg-contain bg-no-repeat opacity-20"
+  ></div>
+  <div class="absolute inset-0 bg-[#C7E3CD]/80"></div>
+
+  <div class="relative z-10 mx-auto max-w-5xl">
+    <div class="mb-6 text-left">
+      <h2 class="text-3xl font-bold text-slate-900">Commissions</h2>
+      <p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
+        Voici la répartition des commissions selon les catégories principales.
+      </p>
+    </div>
+
+    <div id="commission" class="flex flex-col gap-6  pl-10 pr-10 pt-6 pb-6 sm:pl-12 sm:pr-12 sm:pt-8 sm:pb-8 lg:pl-16 lg:pr-16 lg:pt-10 lg:pb-10">
+      <div class="relative h-72 max-w-3xl flex flex-col md:flex-row w-full overflow-hidden bg-white shadow-sm border border-slate-200 rounded-[1rem] rounded-tl-[1rem] rounded-tr-[4.5rem]" style="--card-pl: 2.25rem; --card-pr: 2.25rem;">
+        <div class="relative md:w-2/5 shrink-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1471&q=80"
+            alt="card-image"
+            class="hidden md:block h-full w-full object-cover rounded-br-[4rem]"
+          />
+        </div>
+        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8" >
+          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">
+            Commission de lancement
+          </h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">
+            Une commission dédiée aux projets en phase de lancement avec un accompagnement stratégique et opérationnel.
+          </p>
+          <div>
+            <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative h-72 lg:ml-20 max-w-3xl flex flex-col md:flex-row w-full overflow-hidden bg-white shadow-sm border border-slate-200 rounded-[1.35rem] rounded-tl-[4rem] rounded-tr-[1rem]" style="--card-pl: 2.5rem; --card-pr: 2.5rem;">
+        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8">
+         <h4 class="mb-2 text-[#005c49] text-xl font-semibold">
+            Commission de croissance
+          </h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">
+            Idéale pour accélérer la visibilité, le développement commercial et l’optimisation des performances.
+          </p>
+          <div>
+            <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="relative md:w-2/5 shrink-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1471&q=80"
+            alt="card-image"
+            class="hidden md:block h-full w-full object-cover rounded-bl-[4rem]"
+          />
+        </div>
+        
+      </div>
+
+      <div class="relative h-72 lg:ml-10 max-w-3xl flex flex-col md:flex-row w-full overflow-hidden bg-white shadow-sm border border-slate-200 rounded-[1.35rem] rounded-bl-[4rem] rounded-tr-[1rem]" style="--card-pl: 2.75rem; --card-pr: 2.75rem;">
+        <div class="relative md:w-2/5 shrink-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1471&q=80"
+            alt="card-image"
+            class="hidden md:block h-full w-full object-cover rounded-br-[4rem]"
+          />
+        </div>
+        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8" >
+          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">
+            Commission de partenariat
+          </h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">
+            Conçue pour créer des alliances solides, pérennes et alignées avec la stratégie de chaque acteur.
+          </p>
+          <div>
+            <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative h-72 max-w-3xl flex flex-col md:flex-row w-full overflow-hidden bg-white shadow-sm border border-slate-200 rounded-[1rem] rounded-tl-[1rem] rounded-br-[4.5rem]" style="--card-pl: 2.25rem; --card-pr: 2.25rem;">
+        
+        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8" >
+           <h4 class="mb-2 text-[#005c49] text-xl font-semibold">
+            Commission d’excellence
+          </h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">
+            Un accompagnement premium pour les projets qui recherchent une qualité d’exécution et une forte valeur ajoutée.
+          </p>
+          <div>
+            <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="relative md:w-2/5 shrink-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1471&q=80"
+            alt="card-image"
+            class="hidden md:block h-full w-full object-cover rounded-bl-[4rem]"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="w-full bg-white p-8">
+  <div class="flex flex-row flex-wrap items-center justify-center gap-y-6 gap-x-12 bg-white text-center md:justify-between">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-10 h-10">
+      <path d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z" />
+      <path d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.607 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z" />
+      <path d="M4.462 19.462c.42-.419.753-.89 1-1.395.453.214.902.435 1.347.662a6.742 6.742 0 0 1-1.286 1.794.75.75 0 0 1-1.06-1.06Z" />
+    </svg>
+ 
+    <ul class="flex flex-wrap items-center gap-y-2 gap-x-8">
+      <li>
+        <a
+          href="#"
+          class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm"
+        >
+          About Us
+        </a>
+      </li>
+      <li>
+        <a
+          href="#"
+          class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm"
+        >
+          License
+        </a>
+      </li>
+      <li>
+        <a
+          href="#"
+          class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm"
+        >
+          Contribute
+        </a>
+      </li>
+      <li>
+        <a
+          href="#"
+          class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm"
+        >
+          Contact Us
+        </a>
+      </li>
+      <li>
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046120.png"
+                    alt="Dry Eye Icon" class="h-6 w-6  icon-blue">
+            </li>
+            <li>
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png"
+                    alt="Dry Eye Icon" class="h-6 w-6  icon-blue">
+            </li>
+            <li>
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968924.png"
+                    alt="Dry Eye Icon" class="h-7 w-7  icon-blue">
+            </li>
+            <li>
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384005.png"
+                    alt="Dry Eye Icon" class="h-7 w-7  icon-blue">
+            </li>
+    </ul>
+  </div>
+  <p class="block mb-4 text-sm text-center text-slate-500 md:mb-0 border-t border-slate-200 mt-4 pt-4">
+    Copyright © 2026&nbsp; 
+    <a href="https://material-tailwind.com/" target="_blank" rel="noreferrer">Eye of The Future</a>.
+  </p>
+  </footer>
+
+</body>
+</html>
