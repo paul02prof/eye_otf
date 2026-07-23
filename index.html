@@ -24,24 +24,24 @@
                 <details class="relative md:hidden">
                     <summary class="cursor-pointer list-none font-medium text-gray-800">Menu</summary>
                     <div class="absolute right-0 mt-3 w-44 rounded-xl border border-gray-200 bg-white p-3 shadow-lg">
-                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">À propos</a>
-                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Programmes</a>
-                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Actualités</a>
-                        <a href="#" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Contact</a>
+                        <a href="#missions" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Activités</a>
+                        <a href="#actualite" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Actualités</a>
+                        <a href="#commission" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Commisions</a>
+                        <a href="#contact" class="block rounded-lg px-3 py-2 hover:bg-gray-100">Contact</a>
                     </div>
                 </details>
 
                 <nav class="hidden md:flex gap-16 font-medium text-gray-800 ">
-                    <a href="#" class="text-gray-800 hover:text-[#01594B]">À propos</a>
-                    <a href="#" class="text-gray-800 hover:text-[#01594B]">Programmes</a>
-                    <a href="#" class="text-gray-800 hover:text-[#01594B]">Actualités</a>
-                    <a href="#" class="text-gray-800 hover:text-[#01594B]">Contact</a>
+                    <a href="#missions" class="text-gray-800 hover:text-[#01594B]">Activités</a>
+                    <a href="#actualite" class="text-gray-800 hover:text-[#01594B]">Actualités</a>
+                    <a href="#commission" class="text-gray-800 hover:text-[#01594B]">Commisions</a>
+                    <a href="#contact" class="text-gray-800 hover:text-[#01594B]">Contact</a>
                 </nav>
             </div>
         </header>
 
         <section class="relative overflow-hidden px-6 grid lg:grid-cols-2 items-center min-h-[70vh] py-6 lg:py-4">
-            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center md:hidden"></div>
+            <div class="absolute inset-0 bg-[url('img/men2.jpeg')] bg-cover bg-center md:hidden"></div>
             <div class="absolute inset-0 bg-black/55 md:hidden"></div>
 
             <div class="relative z-10 md:relative md:z-auto">
@@ -56,11 +56,11 @@
 
                 <div class="flex gap-6 mt-8">
                     <button class="bg-[#01594B] hover:bg-[#01594B]/90 text-white px-6 py-3 rounded-md font-semibold shadow-md">
-                        Soutenir l'action
+                       <a href="#soutenir" class="text-white">Soutenir l'action</a>
                     </button>
 
                     <button class=" hidden md:block font-semibold text-white md:text-gray-900">
-                        Voir nos programmes →
+                       <a href="#commission" class="text-black"> Voir nos programmes →</a>
                     </button>
                 </div>
             </div>
@@ -68,28 +68,27 @@
             <div class="relative hidden lg:block h-[650px]">
                 <div class="absolute right-8 top-8 space-y-36 space-x-12">
                     <img src="img/hd1.png" class="w-72 rounded-3xl shadow-2xl object-cover">
-                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80" class="w-52 rounded-3xl shadow-2xl object-cover">
+                    </div>
+
+                <div class="absolute right-32 top-64 space-y-8">
+                    <img src="img/her3.jpeg" class="w-80 rounded-3xl shadow-2xl object-cover">
                 </div>
 
-                <div class="absolute right-70 top-60 space-y-8">
-                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80" class="w-72 rounded-3xl shadow-2xl object-cover">
-                </div>
-
-                <div class="absolute right-[470px] top-0">
-                    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" class="w-80 rounded-3xl shadow-2xl object-cover">
+                <div class="absolute right-96 top-24">
+                    <img src="img/her4.png" class="w-80 rounded-2xl shadow-sm object-cover">
                 </div>
             </div>
         </section>
     </div>
 </div>
 <!-- Missions -->
-<section class="py-6 px-6 bg-[#FDF5F1] relative w-full overflow-hidden">
+<section id="missions" class="py-6 px-6 bg-[#FDF5F1] relative w-full overflow-hidden">
    <div class="absolute inset-0 bg-[url('img/bg_miss.png')] bg-center bg-cover bg-repeat opacity-10"></div>
   
     <div class="container relative min-w-full px-1 sm:px-2">
       
 
-        <h2 class="text-2xl font-bold text-center text-slate-900 mb-4 sm:mb-6">Nos priorités</h2>
+        <h2 class="text-2xl font-bold text-center text-slate-900 mb-4 sm:mb-6">Nos Activités</h2>
         <p class="text-base text-center text-slate-600 mx-auto mb-6 sm:mb-8 max-w-2xl">
             Nous agissons dans trois axes essentiels pour renforcer la résilience des communautés et contribuer aux Objectifs de Développement Durable.
         </p>
@@ -101,11 +100,10 @@
                 </div>
                 <div class="flex flex-1 flex-col justify-between p-5">
                     <div>
-                        <h6 class="mb-2 text-xl font-semibold text-slate-800">Éducation</h6>
-                        <p class="text-sm leading-relaxed text-slate-600">Accès à l’éducation de qualité, alphabétisation et formation des jeunes.</p>
+                        <h6 class="mb-2 text-xl font-semibold text-[#01594B]">Cellule d'écoute et suivi</h6>
+                        <p class="text-sm leading-relaxed text-slate-600">Elle offre un espace confidentiel d'accueil, d'écoute et d'accompagnement aux personnes confrontées à des difficultés sociales, psychologiques ou personnelles. Elle oriente les bénéficiaires vers des solutions adaptées et assure un suivi personnalisé.</p>
                     </div>
-                    <button class="mt-4 w-fit rounded-md bg-slate-800 px-4 py-2 text-sm text-white transition-all hover:bg-slate-700" type="button">Lire plus</button>
-                </div>
+                      </div>
             </div>
 
             <div class="group relative flex min-h-[360px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
@@ -114,11 +112,10 @@
                 </div>
                 <div class="flex flex-1 flex-col justify-between p-5">
                     <div>
-                        <h6 class="mb-2 text-xl font-semibold text-slate-800">Santé</h6>
-                        <p class="text-sm leading-relaxed text-slate-600">Prévention, sensibilisation et accompagnement sanitaire des communautés rurales.</p>
+                        <h6 class="mb-2 text-xl font-semibold text-[#01594B]">Montage de projet et plaidoyer</h6>
+                        <p class="text-sm leading-relaxed text-slate-600">L'activité de Montage de projet et plaidoyer accompagne les jeunes, les associations et les communautés dans la conception, la planification et la recherche de financement de leurs initiatives. Elle mène également des actions de plaidoyer pour promouvoir les droits.</p>
                     </div>
-                    <button class="mt-4 w-fit rounded-md bg-slate-800 px-4 py-2 text-sm text-white transition-all hover:bg-slate-700" type="button">Lire plus</button>
-                </div>
+                     </div>
             </div>
 
             <div class="group relative flex min-h-[360px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
@@ -127,25 +124,24 @@
                 </div>
                 <div class="flex flex-1 flex-col justify-between p-5">
                     <div>
-                        <h6 class="mb-2 text-xl font-semibold text-slate-800">Environnement</h6>
-                        <p class="text-sm leading-relaxed text-slate-600">Protection des ressources naturelles et sensibilisation à la transition écologique.</p>
+                        <h6 class="mb-2 text-xl font-semibold text-[#01594B]">Entrepreneuriat</h6>
+                        <p class="text-sm leading-relaxed text-slate-600">L'activité Entrepreneuriat encourage l'innovation, l'autonomisation économique et la création d'entreprises à fort impact social. À travers des formations, du mentorat et un accompagnement technique, elle aide les jeunes à transformer leurs idées en projets viables et durables.</p>
                     </div>
-                    <button class="mt-4 w-fit rounded-md bg-slate-800 px-4 py-2 text-sm text-white transition-all hover:bg-slate-700" type="button">Lire plus</button>
-                </div>
+                     </div>
             </div>
         </div>
     </div>
 </section>
 
 <!-- À la une -->
-<section class="flex w-full flex-col bg-[#1B4164]">
+<section id="actualite" class="flex w-full flex-col bg-[#1B4164]">
     <section class="mx-auto flex max-w-5xl flex-col gap-4 rounded-2xl bg-[#1B4164] p-4 sm:p-5 lg:flex-row lg:p-6">
         <div class="w-full overflow-hidden rounded-xl mr-5 lg:w-[58%]">
             <h2 class="text-2xl font-semibold mb-5 text-white">À la une</h2>
-            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=80" alt="Campagne de sensibilisation" class="h-64 w-full object-cover rounded-lg sm:h-72" />
+            <img src="img/une1.jpg" alt="Campagne de sensibilisation" class="h-64 w-full object-cover rounded-lg sm:h-72" />
             <div class="p-4 text-white">
-                <p class="mt-1 text-md text-white">Notre nouvelle campagne de sensibilisation soutient les communautés rurales autour des ODD et de l’éducation inclusive.</p>
-                <p class="mt-3 text-xs font-medium text-slate-400">12 juillet 2026</p>
+                <p class="mt-1 text-md text-white">SESSION DE RENFORCEMENT des capacités des associations sur la Gouvernance et Présentation des projets en lien avec les ODD</p>
+                <p class="mt-3 text-xs font-medium text-slate-400">15 Juillet 2026</p>
             </div>
         </div>
 
@@ -153,30 +149,30 @@
             <h2 class="text-2xl font-semibold mb-3 text-white">Dernières actions</h2>
             <div class="rounded-xl p-2">
                 <div class="flex items-start gap-3">
-                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=300&q=80" alt="Formation" class="h-24 w-24 rounded-lg object-cover" />
+                    <img src="img/act1.jpg" alt="Formation" class="h-24 w-24 rounded-lg object-cover" />
                     <div class="min-w-0 flex-1">
-                        <h3 class="text-sm font-semibold text-white">Formation des jeunes</h3>
-                        <p class="mt-1 text-xs text-white">Des ateliers pratiques pour renforcer les compétences et l’insertion professionnelle.</p>
+                        <h3 class="text-sm font-semibold text-white">Environnement</h3>
+                        <p class="mt-1 text-xs text-white">AJEF ET EYES OF THE FUTURE valident le plan d'action 2026 et lancent la collecte pour le projet « EMPLOIS VERTS ».</p>
                     </div>
                 </div>
             </div>
 
             <div class="rounded-xl p-2">
                 <div class="flex items-start gap-3">
-                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=300&q=80" alt="Campagne santé" class="h-24 w-24 rounded-lg object-cover" />
+                    <img src="img/act2.jpg" alt="Campagne santé" class="h-24 w-24 rounded-lg object-cover" />
                     <div class="min-w-0 flex-1">
-                        <h3 class="text-sm font-semibold text-white">Campagne santé</h3>
-                        <p class="mt-1 text-xs text-white">Sensibilisation aux bonnes pratiques sanitaires dans les zones les plus vulnérables.</p>
+                        <h3 class="text-sm font-semibold text-white">Projets </h3>
+                        <p class="mt-1 text-xs text-white">Évaluation des projets d’ "Eyes of the Future" au CPFF de Tsinga sous le parrainage du 1er Adjoint au Maire de Yaoundé 2.</p>
                     </div>
                 </div>
             </div>
 
             <div class="rounded-xl p-2">
                 <div class="flex items-start gap-3">
-                    <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=300&q=80" alt="Protection environnement" class="h-24 w-24 rounded-lg object-cover" />
+                    <img src="img/act3.jpg" alt="Protection environnement" class="h-24 w-24 rounded-lg object-cover" />
                     <div class="min-w-0 flex-1">
                         <h3 class="text-sm font-semibold text-white">Protection de l’environnement</h3>
-                        <p class="mt-1 text-xs text-white">Plantation d’arbres et actions de sensibilisation autour de la biodiversité.</p>
+                        <p class="mt-1 text-xs text-white">Eyes of the Future en partenariat avec l’AJEF réorganise sa  stratégie pour un impact accru auprès des CTD</p>
                     </div>
                 </div>
             </div>
@@ -184,14 +180,14 @@
     </section>
 </section>
 
-<!-- Programmes -->
-<section class="relative w-full overflow-hidden bg-[#C7E3CD] px-6 py-10 sm:px-8 lg:px-10" >
+<!-- Commission -->
+<section id="commission" class="relative w-full overflow-hidden bg-[#C7E3CD] px-6 py-10 sm:px-8 lg:px-10" >
   <div class="absolute inset-0 bg-[url('img/bg_comm.png')] bg-center bg-contain bg-repeat opacity-130"></div>
   <div class="absolute inset-0 bg-[#C7E3CD]/80"></div>
 
   <div class="relative z-10 mx-auto max-w-5xl">
     <div class="mb-6 text-left">
-      <h2 class="text-3xl font-bold text-slate-900">Nos programmes</h2>
+      <h2 class="text-3xl font-bold text-slate-900">Nos Comissions</h2>
       <p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
         Chaque intervention est pensée pour répondre aux besoins concrets des communautés et soutenir les ODD.
       </p>
@@ -202,19 +198,25 @@
         <div class="relative md:w-2/5 shrink-0 overflow-hidden">
           <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1471&q=80" alt="Éducation" class="hidden md:block h-full w-full object-cover rounded-br-[4rem]" />
         </div>
-        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8">
-          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Programme éducation</h4>
-          <p class="mb-8 text-slate-600 leading-normal font-light">Soutien scolaire, accès aux ressources éducatives et renforcement des capacités des enseignants.</p>
-          <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">En savoir plus<svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
-        </div>
+        <div class="p-6 sm:p-8 pt-8 md:pt-6 pr-6 md:pr-8">
+          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Commission Éducation</h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">La Commission Éducation fait de l'apprentissage un levier essentiel pour le développement des jeunes et des communautés. Elle encourage l'accès à une éducation inclusive, innovante et de qualité.
+
+</p>
+          <p class=" hidden md:block mb-8 text-slate-600 leading-normal font-light">Elle accompagne les apprenants dans le développement de leurs compétences et de leur leadership pour un avenir durable.</p>
+          
+           </div>
       </div>
 
       <div class="relative h-72 lg:ml-20 max-w-3xl flex flex-col md:flex-row w-full overflow-hidden bg-white shadow-sm border border-slate-200 rounded-[1.35rem] rounded-tl-[4rem] rounded-tr-[1rem]" style="--card-pl: 2.5rem; --card-pr: 2.5rem;">
-        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8">
-          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Programme santé</h4>
-          <p class="mb-8 text-slate-600 leading-normal font-light">Actions de prévention sanitaire, dépistage précoce et accès aux soins dans les zones rurales.</p>
-          <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">En savoir plus<svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
-        </div>
+        <div class="p-6 sm:p-8 pt-8 md:pt-6 pr-6 md:pr-8">
+          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Commission Bien-être et Santé</h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">La Commission Bien-être et Santé œuvre pour améliorer la qualité de vie des populations grâce à la prévention, à l'éducation sanitaire et à la promotion de modes de vie sains.
+
+</p>
+          <p class=" hidden md:block mb-8 text-slate-600 leading-normal font-light">Elle organise des campagnes de sensibilisation, des actions de proximité et des activités communautaires afin de favoriser l'accès  au bien-être pour tous.</p>
+          
+           </div>
         <div class="relative md:w-2/5 shrink-0 overflow-hidden">
           <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1471&q=80" alt="Santé" class="hidden md:block h-full w-full object-cover rounded-bl-[4rem]" />
         </div>
@@ -224,29 +226,148 @@
         <div class="relative md:w-2/5 shrink-0 overflow-hidden">
           <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1471&q=80" alt="Environnement" class="hidden md:block h-full w-full object-cover rounded-br-[4rem]" />
         </div>
-        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8">
-          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Programme environnement</h4>
-          <p class="mb-8 text-slate-600 leading-normal font-light">Protection des écosystèmes locaux, reboisement et éducation à l’environnement.</p>
-          <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">En savoir plus<svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
-        </div>
+        <div class="p-6 sm:p-8 pt-8 md:pt-6 pr-6 md:pr-8">
+          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Commission Genre et Inclusion</h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">La Commission Genre et Inclusion promeut l'égalité des chances, le respect des droits humains et la participation de tous au développement de la société.
+
+</p>
+          <p class=" hidden md:block mb-8 text-slate-600 leading-normal font-light">Elle met en œuvre des actions en faveur de l'autonomisation des femmes, de l'inclusion des personnes vulnérables et de la lutte contre toutes les formes de discrimination.
+
+</p>
+          
+           </div>
       </div>
 
       <div class="relative h-72 lg:ml-36 max-w-3xl flex flex-col md:flex-row w-full overflow-hidden bg-white shadow-sm border border-slate-200 rounded-[1.35rem] rounded-bl-[1rem] rounded-br-[4rem]" style="--card-pl: 2.75rem; --card-pr: 2.75rem;">
+        <div class="p-6 sm:p-8 pt-8 md:pt-6 pr-6 md:pr-8">
+          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Commission Environnement</h4>
+          <p class="mb-8 text-slate-600 leading-normal font-light">La Commission Environnement agit pour la protection des écosystèmes et la promotion du développement durable travers des campagnes de reboisement, de gestion des déchets et d'éducation environnementale. 
+
+</p>
+          <p class=" hidden md:block mb-8 text-slate-600 leading-normal font-light">À travers des campagnes de reboisement et de gestion des déchets, elle mobilise les citoyens pour préserver les ressources naturelles.</p>
+          
+           </div>
         <div class="relative md:w-2/5 shrink-0 overflow-hidden">
           <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1471&q=80" alt="Environnement" class="hidden md:block h-full w-full object-cover rounded-br-[4rem]" />
         </div>
-        <div class="p-6 sm:p-8 pt-8 md:pt-10 pr-6 md:pr-8">
-          <h4 class="mb-2 text-[#005c49] text-xl font-semibold">Programme environnement</h4>
-          <p class="mb-8 text-slate-600 leading-normal font-light">Protection des écosystèmes locaux, reboisement et éducation à l’environnement.</p>
-          <a href="#" class="text-slate-800 font-semibold text-sm hover:underline flex items-center">En savoir plus<svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
-        </div>
+        
       </div>
     </div>
   </div>
 </section>
 
+<!-- nous soutenir -->
+<section id="soutenir" class="relative w-full overflow-hidden bg-[#C7E3CD] px-6 py-10  sm:px-8 lg:px-10" >
+  <div class="absolute inset-0 bg-[url('img/bg_comm.png')] bg-center bg-contain bg-repeat opacity-130"></div>
+  <div class="absolute inset-0 bg-[#C7E3CD]/80"></div>
+
+  <div class="relative z-10 mx-auto max-w-5xl">
+    <div class="mb-4 text-left">
+      <h2 class="text-3xl font-bold text-slate-900">Nous soutenir</h2>
+      <p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
+        Votre contribution peut se faire à travers:
+      </p>
+    </div>
+ <div class="grid grid-cols-1  min-h-96 pt-3 pb-6 lg:grid-cols-3 lg:min-h-96 lg:gap-8">
+
+  <div class="h-32 rounded mt-6 mb-36 sm:mt-0 bg-gray-300">
+     <a href="#" class="group relative block h-64 sm:h-80 lg:h-96">
+  <span class="absolute inset-0 border-2 border-dashed border-black"></span>
+
+  <div
+    class="relative flex h-full transform items-end border-2 border-black bg-white transition-transform group-hover:-translate-x-2 group-hover:-translate-y-2 bg-[url('img/volunteer.jpeg')] bg-center bg-cover bg-no-repeat opacity-80 group-hover:bg-white"
+  >
+    <div
+      class="px-4 pb-4 transition-opacity group-hover:absolute group-hover:opacity-0 sm:px-6 sm:pb-4 lg:px-8 lg:pb-8"
+    >
+      
+      <h2 class="mt-4 text-white text-xl font-medium sm:text-2xl lg:text-3xl">Le Bénévolat</h2>
+    </div>
+
+    <div
+      class="absolute  p-4 opacity-0 transition-opacity group-hover:relative group-hover:opacity-100 sm:p-6 lg:p-8"
+    >
+      <h3 class="mt-4 text-xl font-medium sm:text-2xl">Le Bénévolat</h3>
+
+      <p class="mt-4 text-sm sm:text-base">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, praesentium
+        voluptatem omnis atque culpa repellendus.
+      </p>
+
+      <p class="mt-8 font-bold">Read more</p>
+    </div>
+  </div>
+</a>
+
+  </div>
+  <div class="h-32 mt-6 mb-36  sm:mt-0 rounded bg-gray-300">
+     <a href="#" class="group relative block h-64 sm:h-80 lg:h-96">
+  <span class="absolute inset-0 border-2 border-dashed border-black"></span>
+
+  <div
+    class="relative flex h-full transform items-end border-2 border-black bg-white transition-transform group-hover:-translate-x-2 group-hover:-translate-y-2 bg-[url('img/partenariat.jpeg')] bg-center bg-cover bg-no-repeat opacity-80 group-hover:bg-white"
+  >
+    <div
+      class="px-4 pb-4 transition-opacity group-hover:absolute group-hover:opacity-0 sm:px-6 sm:pb-4 lg:px-8 lg:pb-8"
+    >
+      
+      <h2 class="mt-4 text-white text-xl font-medium sm:text-2xl lg:text-3xl">Les Partenariats</h2>
+    </div>
+
+    <div
+      class="absolute p-4 opacity-0 transition-opacity group-hover:relative group-hover:opacity-100 sm:p-6 lg:p-8"
+    >
+      <h3 class="mt-4 text-xl font-medium sm:text-2xl">Les Partenariats</h3>
+
+      <p class="mt-4 text-sm sm:text-base">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, praesentium
+        voluptatem omnis atque culpa repellendus.
+      </p>
+
+      <p class="mt-8 font-bold">Read more</p>
+    </div>
+  </div>
+</a>
+
+  </div>
+  <div class="h-32 mt-6 mb-36 sm:mt-0 rounded bg-gray-300">
+     <a href="#" class="group relative block h-64 sm:h-80 lg:h-96">
+  <span class="absolute inset-0 border-2 border-dashed border-black"></span>
+
+  <div
+    class="relative flex h-full transform items-end border-2 border-black bg-white transition-transform group-hover:-translate-x-2 group-hover:-translate-y-2 bg-[url('img/leveefond.jpeg')] bg-center bg-cover bg-no-repeat opacity-80 "
+  >
+    <div
+      class="px-4 pb-4 transition-opacity group-hover:absolute group-hover:opacity-0 sm:px-6 sm:pb-4 lg:px-8 lg:pb-8"
+    >
+      
+      <h2 class="mt-4 text-white text-xl font-medium sm:text-2xl lg:text-3xl">Levées de fonds</h2>
+    </div>
+
+    <div
+      class="absolute p-4 opacity-0 transition-opacity group-hover:relative group-hover:opacity-100 sm:p-6 lg:p-8"
+   >
+      <h3 class="mt-4 text-xl font-medium sm:text-2xl">Les Levées de fonds</h3>
+
+      <p class="mt-4 text-sm sm:text-base">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, praesentium
+        voluptatem omnis atque culpa repellendus.
+      </p>
+
+      <p class="mt-8 font-bold">Read more</p>
+    </div>
+  </div>
+</a>
+
+  </div>
+</div>
+
+  </div>
+</section>
+
+
 <!-- Footer -->
-<footer class="w-full bg-white p-8">
+<footer id="contact" class="w-full bg-white p-8">
   <div class="flex flex-row flex-wrap items-center justify-center gap-y-6 gap-x-12 bg-white text-center md:justify-between">
       <div class="flex items-center gap-3 text-[#01594B]">
                 <img src="img/logo-rb.png" class="w-16 rounded-3xl">
@@ -255,36 +376,36 @@
  
     <ul class="flex flex-wrap items-center gap-y-2 gap-x-8">
       <li>
-        <a href="#" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">À propos</a>
+        <a href="#missions" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">Activités</a>
       </li>
       <li>
-        <a href="#" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">Nos programmes</a>
+        <a href="#actualite" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">Actualités</a>
       </li>
       <li>
         <a href="#" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">Faire un don</a>
       </li>
       <li>
-        <a href="#" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">Contact</a>
+        <a href="#contact" class="text-slate-700 hover:text-slate-500 focus:text-slate-500 text-sm">Contact</a>
       </li>
-      <li>
+      <li><a href="https://vm.tiktok.com/ZS91KuafLomwd-E9fN1/">
         <img src="https://cdn-icons-png.flaticon.com/512/3046/3046120.png"
                     alt="Dry Eye Icon" class="h-6 w-6  icon-blue">
-            </li>
-            <li>
+            </a></li>
+            <li><a href="https://www.instagram.com/eyeof_thefuture?igsh=amltMmk4cmo4aTRr">
         <img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png"
                     alt="Dry Eye Icon" class="h-6 w-6  icon-blue">
-            </li>
-            <li>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/eye-of-the-future-2189123a6?utm_source=share_via&utm_content=profile&utm_medium=member_android">
         <img src="https://cdn-icons-png.flaticon.com/512/5968/5968924.png"
                     alt="Dry Eye Icon" class="h-7 w-7  icon-blue">
-            </li>
-            <li>
+            </a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61586671202870">
         <img src="https://cdn-icons-png.flaticon.com/512/1384/1384005.png"
                     alt="Dry Eye Icon" class="h-7 w-7  icon-blue">
-            </li>
+            </a></li>
     </ul>
   </div>
-  <p class="block mb-4 text-sm text-center text-slate-500 md:mb-0 border-t border-slate-200 mt-4 pt-4">
+  <p class="block mb-4 text-sm text-center text-slate-500 md:mb-0 border-t border-slate-200 mt-2 pt-2">
     © 2026 Eye of the Future — ONG au Cameroun.
   </p>
   </footer>
